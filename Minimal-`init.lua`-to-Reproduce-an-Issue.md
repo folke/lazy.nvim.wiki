@@ -24,6 +24,7 @@ vim.opt.runtimepath:prepend(lazypath)
 
 -- install plugins
 local plugins = {
+  -- do not remove the colorscheme!
   "folke/tokyonight.nvim",
   -- add any other pugins here
 }
@@ -33,5 +34,6 @@ require("lazy").setup(plugins, {
 
 -- add anything else here
 vim.opt.termguicolors = true
+-- do not remove the colorscheme!
 vim.cmd([[colorscheme tokyonight]])
 ```
