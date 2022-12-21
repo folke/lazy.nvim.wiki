@@ -34,5 +34,4 @@ require("lazy").setup(plugins, {
 -- add anything else here
 vim.opt.termguicolors = true
 vim.cmd([[colorscheme tokyonight]])
-require("noice").setup()
 ```
